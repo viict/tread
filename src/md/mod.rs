@@ -13,9 +13,6 @@ pub mod sanitize;
 mod scan;
 mod table;
 
-// The renderer and pager (later rolls) consume these; in a binary crate a
-// `pub use` re-export on its own does not count as a use.
-#[allow(unused_imports)]
 pub use ast::{Align, Block, Document, Inline, LinkRefs, ListItem, ListKind};
 
 /// Parse a markdown document. A leading `---` YAML frontmatter block is

@@ -20,7 +20,9 @@ mod open;
 mod dump;
 mod json;
 mod key;
-mod md;
+// The markdown parser lives in the library half of the crate (`src/lib.rs`);
+// imported here so every module keeps reaching it as `crate::md`.
+use tread::md;
 mod nav;
 mod pager;
 mod plat;

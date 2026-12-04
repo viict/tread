@@ -11,6 +11,11 @@ keywords = ["pager", "markdown", "csv", "json", "code"]
 categories = ["command-line-utilities", "text-processing"]
 exclude = ["trajectory.json", "tools/__pycache__", ".claude", "CLAUDE.md", ".github"]
 
+# The parsers, for other programs (`src/lib.rs`); the binary uses them too.
+[lib]
+name = "tread"
+path = "src/lib.rs"
+
 [[bin]]
 name = "tread"
 path = "src/main.rs"
